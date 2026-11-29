@@ -62,6 +62,6 @@ For each partial dependence curve, we vary one feature on the same held-out inpu
 
 ## AI statement
 
-I used OpenAI Codex to discuss dataset selection and experiment design, implement the loaders and analysis, troubleshoot execution, and draft documentation. To check the results, we ran the existing smoke tests, verified dataset dimensions and target columns, reproduced the held-out scores, and inspected the saved curve data and plots.
+We used OpenAI Codex to discuss dataset selection and experiment design, implement the loaders and analysis, troubleshoot execution, and draft documentation. To check the results, we ran the existing smoke tests, verified dataset dimensions and target columns, reproduced the held-out scores, and inspected the saved curve data and plots.
 
 The original assignment and submission instructions are in [old_readme.md](old_readme.md).
